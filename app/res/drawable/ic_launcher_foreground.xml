@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- كتاب مفتوح: صفحتان بيضاوان على خلفية خضراء -->
+    <path android:pathData="M54,40 C47,34 37,32 28,34 L28,74 C37,72 47,74 54,80 Z"
+        android:fillColor="#FFFFFF"/>
+    <path android:pathData="M54,40 C61,34 71,32 80,34 L80,74 C71,72 61,74 54,80 Z"
+        android:fillColor="#F3EAD3"/>
+    <!-- عمود الكتاب -->
+    <path android:pathData="M54,40 L54,80" android:strokeWidth="2.5"
+        android:strokeColor="#14532D"/>
+    <!-- سطور النص -->
+    <path android:pathData="M34,44 C40,42.5 46,43.5 50,46 M34,52 C40,50.5 46,51.5 50,54 M34,60 C40,58.5 46,59.5 50,62"
+        android:strokeWidth="2.5" android:strokeColor="#14532D"
+        android:strokeLineCap="round"/>
+    <path android:pathData="M74,44 C68,42.5 62,43.5 58,46 M74,52 C68,50.5 62,51.5 58,54 M74,60 C68,58.5 62,59.5 58,62"
+        android:strokeWidth="2.5" android:strokeColor="#14532D"
+        android:strokeLineCap="round"/>
+    <!-- علامة ذهبية -->
+    <path android:pathData="M66,34 L66,50 L62,46 L58,50 L58,35.5 C60.5,34.8 63.5,34.3 66,34 Z"
+        android:fillColor="#C9A227"/>
+</vector>
